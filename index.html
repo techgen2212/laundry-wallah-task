@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laundry Wallah | Laundry Mart</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #263238;
+      background: #f4f8fb;
+    }
+    header {
+      background: linear-gradient(135deg, #087e8b, #20a4a8);
+      color: white;
+      text-align: center;
+      padding: 42px 20px;
+    }
+    header h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3rem); }
+    header p { margin: 0; font-size: 1.05rem; }
+    nav {
+      background: #075e68;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 1000px; margin: 28px auto; padding: 0 18px; }
+    section {
+      background: white;
+      margin-bottom: 22px;
+      padding: 26px;
+      border-radius: 12px;
+      box-shadow: 0 3px 14px rgba(0,0,0,.06);
+    }
+    h2 { color: #087e8b; margin-top: 0; }
+    .about-layout {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .about-layout p { flex: 1 1 340px; margin: 0; }
+    .laundry-art {
+      flex: 0 1 280px;
+      width: 100%;
+      max-width: 280px;
+      height: auto;
+      display: block;
+      margin: auto;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      padding: 0;
+      list-style: none;
+    }
+    .services li {
+      background: #eaf7f7;
+      border-left: 4px solid #20a4a8;
+      padding: 12px 15px;
+      border-radius: 7px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+    th, td { border: 1px solid #b8c9cc; padding: 12px; text-align: left; }
+    th { background: #087e8b; color: white; }
+    tr:nth-child(even) { background: #f0f7f8; }
+    form { display: grid; gap: 14px; max-width: 600px; }
+    label { font-weight: bold; }
+    input {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #b8c9cc;
+      border-radius: 6px;
+      font: inherit;
+      margin-top: 5px;
+    }
+    button {
+      background: #087e8b;
+      color: white;
+      border: 0;
+      padding: 12px 22px;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      width: fit-content;
+    }
+    button:hover { background: #075e68; }
+    footer {
+      background: #123d45;
+      color: white;
+      text-align: center;
+      padding: 22px 15px;
+    }
+    footer p { margin: 4px 0; }
+    @media (max-width: 560px) {
+      nav a { display: inline-block; margin: 5px 8px; }
+      section { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Laundry Wallah / Laundry Mart</h1>
+    <p>Fresh, clean and perfectly cared-for clothes — made easy.</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#prices">Price List</a>
+    <a href="#book">Book Now</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <div class="about-layout">
+        <p>
+          Welcome to Laundry Wallah / Laundry Mart, your one-stop solution for all
+          your laundry needs. Our dedicated team provides careful and reliable
+          service to keep your clothes fresh, clean and ready to wear. From everyday
+          washing to special garment care, we handle every item with attention.
+          We focus on quality, convenience and customer satisfaction, giving you
+          a hassle-free laundry experience every time.
+        </p>
+        <svg class="laundry-art" viewBox="0 0 300 220" role="img" aria-label="Illustration of a washing machine and laundry basket">
+          <rect x="72" y="18" width="156" height="178" rx="13" fill="#d9eef1" stroke="#087e8b" stroke-width="5"/>
+          <rect x="87" y="34" width="126" height="28" rx="5" fill="#ffffff" stroke="#087e8b" stroke-width="3"/>
+          <circle cx="104" cy="48" r="6" fill="#20a4a8"/>
+          <circle cx="126" cy="48" r="6" fill="#20a4a8"/>
+          <rect x="151" y="41" width="48" height="13" rx="4" fill="#b8dce0"/>
+          <circle cx="150" cy="126" r="55" fill="#ffffff" stroke="#087e8b" stroke-width="7"/>
+          <circle cx="150" cy="126" r="39" fill="#b9e3e7" stroke="#20a4a8" stroke-width="5"/>
+          <path d="M119 130 Q135 100 154 128 T185 126" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+          <path d="M22 155 L68 155 L77 197 L14 197 Z" fill="#e8a45b" stroke="#9a622f" stroke-width="3"/>
+          <path d="M22 155 Q44 130 66 155" fill="#f6c27d" stroke="#9a622f" stroke-width="3"/>
+          <path d="M231 162 L280 162 L289 197 L222 197 Z" fill="#f6c27d" stroke="#9a622f" stroke-width="3"/>
+          <path d="M238 162 Q254 139 273 162" fill="#d86f6f" stroke="#9a4545" stroke-width="3"/>
+          <path d="M100 20 Q110 2 126 19" fill="none" stroke="#20a4a8" stroke-width="5" stroke-linecap="round"/>
+          <path d="M139 18 Q153 0 168 18" fill="none" stroke="#e8a45b" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <ul class="services">
+        <li>Washing and Drying</li>
+        <li>Ironing and Folding</li>
+        <li>Dry Cleaning</li>
+        <li>Stain Removal</li>
+        <li>Express Services</li>
+        <li>Special Garment Care</li>
+        <li>And more...</li>
+      </ul>
+    </section>
+
+    <section id="prices">
+      <h2>Price List</h2>
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Washing and Drying</td><td>Rs. 10.00</td></tr>
+          <tr><td>Ironing and Folding</td><td>Rs. 5.00</td></tr>
+          <tr><td>Dry Cleaning</td><td>Rs. 25.00</td></tr>
+          <tr><td>Stain Removal</td><td>Rs. 15.00</td></tr>
+          <tr><td>Express Service</td><td>Rs. 20.00</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="book">
+      <h2>Book Now</h2>
+      <form action="#" method="get">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+        </div>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contact us at: <a href="mailto:info@laundrymart.com" style="color:#ffffff;">info@laundrymart.com</a></p>
+    <p>&copy; 2026 Laundry Wallah / Laundry Mart. All rights reserved.</p>
+  </footer>
+</body>
+</html>
